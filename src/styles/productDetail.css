@@ -1,0 +1,24 @@
+/* ProductDetail.css */
+.product-detail {
+  padding: 2rem 0;
+}
+
+.product-detail-image {
+  max-width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+.main-p {
+  font-family: 'Rajdhani', Arial, sans-serif;
+  font-size: 1.2rem;
+  color: #000000;
+  line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+  .product-detail-image {
+    max-height: 300px;
+  }
+}
